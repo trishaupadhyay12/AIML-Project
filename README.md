@@ -1,4 +1,4 @@
-# Aircraft Wing Performace Measurement Using Machine Learning
+# Aircraft Wing Performance Measurement Using Machine Learning
 
 #Overview
 Every airfoil has unique aerodynamic properties which are governed by its shape. This project aims to predict an airfoils aerodynamic performance with the help of Machine Learning Algorithms.
